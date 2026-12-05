@@ -1,0 +1,7 @@
+{
+  "request_id": "550e8400-e29b-41d4-a716-446655440000",
+  "user_id": "123e4567-e89b-12d3-a456-426614174000",
+  "checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "commit_hash": "a3f5c8d9e1b2046789abcdef0123456789abcdef",
+  "image_digest": "sha256:abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789"
+}
