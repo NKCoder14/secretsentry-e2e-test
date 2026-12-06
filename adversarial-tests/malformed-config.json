@@ -1,0 +1,5 @@
+{
+  "service": "demo",
+  "github_token": "ghp_ZYXWVUTSRQPONMLKJIHGFEDCBA1234567890"
+  "broken_section": [ this is intentionally invalid JSON
+}
