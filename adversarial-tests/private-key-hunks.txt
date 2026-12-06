@@ -3,6 +3,11 @@
 # Baseline filler line 2
 # Baseline filler line 3
 # Baseline filler line 4
+
+# First synthetic private key
+-----BEGIN RSA PRIVATE KEY-----
+MIIEowIBAAKCAEA1234567890ABCDEFGHIJKLMNOPQRSTUVWXYZ
+-----END RSA PRIVATE KEY-----
 # Baseline filler line 5
 # Baseline filler line 6
 # Baseline filler line 7
@@ -33,6 +38,11 @@
 # Baseline filler line 32
 # Baseline filler line 33
 # Baseline filler line 34
+
+# Second synthetic private key
+-----BEGIN RSA PRIVATE KEY-----
+MIIEowIBAAKCAEA9876543210ZYXWVUTSRQPONMLKJIHGFEDC
+-----END RSA PRIVATE KEY-----
 # Baseline filler line 35
 # Baseline filler line 36
 # Baseline filler line 37
